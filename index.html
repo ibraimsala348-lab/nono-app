@@ -1,1 +1,93 @@
 
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta name="theme-color" content="#171421">
+  <meta name="description" content="نونو - مساحتنا الخاصة">
+
+  <title>Nono | نونو</title>
+
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" href="./icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-icon">♡</div>
+      <div>
+        <h1>Nono</h1>
+        <span>مساحتنا الخاصة</span>
+      </div>
+    </div>
+
+    <button class="icon-btn" id="lockBtn">🔒</button>
+  </header>
+
+  <main class="main-content">
+
+    <section class="welcome-card">
+      <span class="welcome-icon">💗</span>
+      <h2>أهلاً بيكم في نونو</h2>
+      <p>كل ذكرى ليها مكان وكل كلمة ليها معنى.</p>
+    </section>
+
+    <section class="chat-section">
+
+      <div class="section-heading">
+        <h2>المحادثة</h2>
+        <span class="online-dot">● خاص</span>
+      </div>
+
+      <div id="messages" class="messages"></div>
+
+      <form id="messageForm" class="message-form">
+        <input
+          type="text"
+          id="messageInput"
+          placeholder="اكتب رسالة..."
+          autocomplete="off"
+          required
+        >
+        <button type="submit">➤</button>
+      </form>
+
+    </section>
+
+    <section class="cards-section">
+      <h2>لما تحتاجي... 💝</h2>
+      <div id="reminderCards" class="reminder-grid"></div>
+    </section>
+
+  </main>
+
+  <nav class="bottom-nav">
+    <button class="active">💬<span>الشات</span></button>
+    <button id="remindersBtn">💌<span>الرسائل</span></button>
+    <button id="settingsBtn">⚙️<span>الإعدادات</span></button>
+  </nav>
+
+  <script src="./database.js"></script>
+  <script src="./settings.js"></script>
+  <script src="./app.js"></script>
+
+  <script>
+    if ("serviceWorker" in navigator) {
+      window.addEventListener("load", () => {
+        navigator.serviceWorker.register("./sw.js")
+          .catch(error => {
+            console.error("Nono Service Worker:", error);
+          });
+      });
+    }
+  </script>
+
+</body>
+</html>
+
