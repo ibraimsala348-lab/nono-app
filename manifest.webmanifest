@@ -1,0 +1,27 @@
+{
+  "name": "سحابة - نظام إدارة المشاريع التجارية",
+  "short_name": "SAHABA",
+  "description": "نظام إدارة ومراقبة المخزون والمبيعات والمشتريات والخزنة والأرباح والديون",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#0f172a",
+  "theme_color": "#059669",
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
